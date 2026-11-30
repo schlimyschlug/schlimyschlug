@@ -8,4 +8,6 @@ I'm always on the lookout for new pals, don't be afraid to walk up to me and say
 <br />
 I'm sorry this page isn't super polished and eye catching, github is so confusing to me 😭 <br />
 <br />
+(You should totally sign my super cool atabook) <br />
+<br />
 [strawpage](https://butterfry.straw.page) / [atabook](https://schlimyschlug.atabook.org/)
