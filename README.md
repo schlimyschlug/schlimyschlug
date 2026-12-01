@@ -10,4 +10,4 @@ I'm sorry this page isn't super polished and eye catching, github is so confusin
 <br />
 (You should totally sign my super cool atabook) <br />
 <br />
-[strawpage](https://butterfry.straw.page) / [atabook](https://schlimyschlug.atabook.org/) / [guns.lol](https://guns.lol/schlimyschlug) / [Tumblr](https://www.tumblr.com/blog/schlimyschlug)
+[strawpage](https://butterfry.straw.page) / [atabook](https://schlimyschlug.atabook.org/) / [guns.lol](https://guns.lol/schlimyschlug) / [tumblr](https://www.tumblr.com/blog/schlimyschlug)
