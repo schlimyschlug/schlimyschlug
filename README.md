@@ -10,6 +10,6 @@ I'm sorry this page isn't super polished and eye catching, github is so confusin
 <br />
 (You should totally sign my super cool atabook) <br />
 <br />
-[strawpage](https://butterfry.straw.page) / [atabook](https://schlimyschlug.atabook.org/) / [guns.lol](https://guns.lol/schlimyschlug) / [tumblr](https://www.tumblr.com/blog/schlimyschlug) <br />
+[strawpage](https://butterfry.straw.page) / [atabook](https://schlimyschlug.atabook.org/) / [guns.lol](https://guns.lol/schlimyschlug) / [tumblr](https://www.tumblr.com/blog/schlimyschlug) / [walloftext](https://walloftext.co/schlimyschlug) <br />
 <br />
 Pretty please with a cherry on top [color my tree!](https://colormytree.me/2026/01M8Z0PK2XNN0R8WFFMQDF4JZ9)
